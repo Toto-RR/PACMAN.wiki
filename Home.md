@@ -1,7 +1,7 @@
 # GRUPO 6
 
 
-### Game Title
+## Game Title
 ![Pac-Man Arrangement logo](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/11a10a01-ac23-4fea-ad5a-b51f53084159/d74alx0-87115401-4520-4f30-88b2-0638e3d9d0a0.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzExYTEwYTAxLWFjMjMtNGZlYS1hZDVhLWI1MWY1MzA4NDE1OVwvZDc0YWx4MC04NzExNTQwMS00NTIwLTRmMzAtODhiMi0wNjM4ZTNkOWQwYTAucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.U0hquJy8LQS36frePJE-UylHlFiAjdDpUjwsGOVggik)
 
 PAC-MAN ARRANGEMENT
@@ -18,7 +18,7 @@ Like the original _Pac-Man_, _Pac-Man Arrangement_ is a maze game in which the o
 
 ***
 
-### Members
+## Members
 
 _Antonio Romanos_ Github account and responsabilities:
 * [Toto-RR](https://github.com/Toto-RR)
@@ -42,7 +42,7 @@ __ Github account and responsabilities:
 
 ***
 
-### Index
+## Index
 General Analysis
 Design
 UI
