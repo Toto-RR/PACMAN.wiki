@@ -38,7 +38,7 @@ __ Github account and responsabilities:
 
 ***
 
-Index
+### Index
 General Analysis
 Design
 UI
