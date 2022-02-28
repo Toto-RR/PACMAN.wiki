@@ -12,6 +12,8 @@ PAC-MAN ARRANGEMENT
 
 PAC-MAN Arrangement is a 1996 videogame which was initially released as part of the _Namco Classic Collection Volume 2_. Nevertheless, it was later included in _Pac-Man Collection_, alongside several versions of _Namco Museum_.
 
+![Pac-Man Screenshot](https://warioforums.com/media/random-pac-man-arrangement-screenshot-0001.228/full)
+
 ***
 
 ### Members
