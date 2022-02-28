@@ -1,4 +1,4 @@
-# Welcome to the PACMAN Arrangement wiki!
+# GRUPO 6
 
 
 ### Game Title
