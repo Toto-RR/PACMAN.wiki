@@ -1,7 +1,7 @@
-### Narrative structure
+## Narrative structure
 
-### Amnalysis of each level
+## Amnalysis of each level
 
-### Gameplay
+## Gameplay
 
-### Controls
+## Controls
