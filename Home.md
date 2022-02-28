@@ -20,7 +20,7 @@ Like the original _Pac-Man_, _Pac-Man Arrangement_ is a maze game in which the o
 
 ## Members
 
-_Antonio Romanos_ Github account and responsabilities:
+_Antonio Romanos's_ Github account and responsabilities:
 * [Toto-RR](https://github.com/Toto-RR)
 * Management
 
