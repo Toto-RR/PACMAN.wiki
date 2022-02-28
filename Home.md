@@ -1,1 +1,1 @@
-Welcome to the PACMAN wiki!
+# GRUPO 6
