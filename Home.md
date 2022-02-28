@@ -11,3 +11,36 @@ PAC-MAN ARRANGEMENT
 ### Game Description
 
 PAC-MAN Arrangement is a 1996 videogame which was initially released as part of the _Namco Classic Collection Volume 2_. Nevertheless, it was later included in _Pac-Man Collection_, alongside several versions of _Namco Museum_.
+
+***
+
+### Members
+
+_Antonio Romanos_ Github account and responsabilities:
+* [Toto-RR](https://github.com/Toto-RR)
+* Management
+
+__ Github account and responsabilities:
+* 
+* Art
+
+__ Github account and responsabilities:
+* 
+* Design
+
+__ Github account and responsabilities:
+* 
+* Code
+
+__ Github account and responsabilities:
+* 
+* QA
+
+***
+
+Index
+General Analysis
+Design
+UI
+Audio
+Art
