@@ -49,4 +49,4 @@ __ Github account and responsabilities:
 * [Design](https://github.com/Toto-RR/PACMAN/wiki/Design)
 * [UI](https://github.com/Toto-RR/PACMAN/wiki/UI)
 * [Audio](https://github.com/Toto-RR/PACMAN/wiki/Audio)
-* [Art]()
+* [Art](https://github.com/Toto-RR/PACMAN/wiki/Art)
