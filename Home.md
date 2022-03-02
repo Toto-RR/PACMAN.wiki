@@ -45,8 +45,8 @@ __ Github account and responsabilities:
 ***
 
 ## Index
-General Analysis
-[Design](https://github.com/Toto-RR/PACMAN/wiki/Audio)
-UI
-Audio
-Art
+* General Analysis
+* [Design](https://github.com/Toto-RR/PACMAN/wiki/Design)
+* UI
+* [Audio](https://github.com/Toto-RR/PACMAN/wiki/Audio)
+* Art
