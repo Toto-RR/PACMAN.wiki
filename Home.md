@@ -1,4 +1,6 @@
-# GRUPO 6
+# **DENMA STUDIOS**
+
+![Ilustración-sin-título](https://user-images.githubusercontent.com/99719601/156336896-db49b0f2-5b80-4b24-b3b2-255db56890d7.jpg)
 
 
 ## Game Title
