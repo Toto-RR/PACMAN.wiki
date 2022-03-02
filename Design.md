@@ -8,6 +8,7 @@ In his broadcasts he talked about the existence of a paranormal phenomena that w
 
 Overnight, the connections radically failed. And, for a long period of time, there was no image or sound from the space station. Days passed until, unexpectedly, a choppy recording arrived in which Peckmann was heard screaming. That was the last record we have of him. Then silence reigned. Subsequent investigations only found his suit abandoned in one of the cabins. No trace of him or any sign that explains what happened. This story is one of the few theories that exist around the origin of the videogame. In a way, fueled by the fact that Toru never revealed it.
 
+![Pac-Man-Is-On-Pills](https://user-images.githubusercontent.com/99719601/156412212-827cd0b2-761f-49f4-87e6-9703225bdf31.jpg)
 
 ## Amnalysis of each level
 
