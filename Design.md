@@ -10,7 +10,7 @@ Overnight, the connections radically failed. And, for a long period of time, the
 
 ![Pac-Man-Is-On-Pills](https://user-images.githubusercontent.com/99719601/156412212-827cd0b2-761f-49f4-87e6-9703225bdf31.jpg)
 
-## Amnalysis of each level
+## Analysis of each level
 
 ## Gameplay
 
