@@ -12,6 +12,14 @@ Overnight, the connections radically failed. And, for a long period of time, the
 
 ## Analysis of each level
 
+
+| Level | Picture | Pellets | Bonus item | Additional feature |
+| :---: | :---: | :--- | :--- | :--- |
+| 1 | ![110px-NCV2-PM_Round_1](https://user-images.githubusercontent.com/99719601/156819121-e7820be6-bbf5-4596-b492-0aba2c124b58.png)
+| 2 |![110px-NCV2-PM_Round_4](https://user-images.githubusercontent.com/99719601/156820754-fcaf695b-d19c-496e-9ace-63c1a7cf8249.png)|---|---|
+| 3 |![NCV2-PM_Round_23](https://user-images.githubusercontent.com/99719601/156821190-5009f20d-1151-4ae5-bdfc-64997b96c73f.png)|---|---|---|
+
+
 ## Gameplay
 
 ## Controls
