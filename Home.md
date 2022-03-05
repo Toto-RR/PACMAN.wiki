@@ -27,7 +27,7 @@ _Antonio Romanos's_ Github account and responsabilities:
 * Management
 
 __ Github account and responsabilities:
-* 
+* [DaniMariages](https://github.com/DaniMariages)
 * Art
 
 __ Github account and responsabilities:
