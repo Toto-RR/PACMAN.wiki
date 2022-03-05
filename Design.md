@@ -12,12 +12,13 @@ Overnight, the connections radically failed. And, for a long period of time, the
 
 ## Analysis of each level
 
+The objective of all levels is take all pellets without let ghosts touch the player.
 
-| Level | Picture | Pellets | Bonus item | Additional feature |
-| :---: | :---: | :--- | :--- | :--- |
-| 1 | ![110px-NCV2-PM_Round_1](https://user-images.githubusercontent.com/99719601/156819121-e7820be6-bbf5-4596-b492-0aba2c124b58.png)
-| 2 |![110px-NCV2-PM_Round_4](https://user-images.githubusercontent.com/99719601/156820754-fcaf695b-d19c-496e-9ace-63c1a7cf8249.png)|---|---|
-| 3 |![NCV2-PM_Round_23](https://user-images.githubusercontent.com/99719601/156821190-5009f20d-1151-4ae5-bdfc-64997b96c73f.png)|---|---|---|
+| Level | Picture | Information |
+| :---: | :---: | :--- | 
+| 1 | ![110px-NCV2-PM_Round_1](https://user-images.githubusercontent.com/99719601/156819121-e7820be6-bbf5-4596-b492-0aba2c124b58.png)| This level has 186 pellets (190 counting power pellets), the bonus item is a Pineapple (100 points). In this level Kinky will be melded with Pinky, then, Pinky will be like a bunny and will be able to jump to somewhere part of the map, the jump will be marked with a circle.
+| 4 |![110px-NCV2-PM_Round_4](https://user-images.githubusercontent.com/99719601/156820754-fcaf695b-d19c-496e-9ace-63c1a7cf8249.png)| This level has 246 pellets (250 counting power pellets), the bonus item is a Peach (500 points). In this level, Kinky will be melded with Blinky, then Blinky will be like a bull and will be able to make a small dash that increases his speed to try to touch the player. This level has the added feature of dashes, when Pac-Man eats one by moving over it in the direction it points, it will charge from one side of the maze to the other. This dash gives the player invulnerability for the duration of the dash. |
+| 23 |![NCV2-PM_Round_23](https://user-images.githubusercontent.com/99719601/156821190-5009f20d-1151-4ae5-bdfc-64997b96c73f.png)|This is the final level, this maze contains 228 pellets and has two parts. Once the Emperor Ghost has landed, it will fly to the top and release four red Kinky clones. Once the player eats 57 pellets, a pellet with the letter 'S' appears in the center of the maze, when the player eat the S-pellet, more ghosts will be added to the maze, this will also repeat when the player eats 114 and 171 pellets and when it respectives S-pellets will be eated, four copies of cyan and orange Kinky will be appear respectively. Once the last S-pellet will be eated (after eat 228 pellets) the Emperor Ghost will descend to the centre of the maze and refill it with green pellets, the player will be back at the starting position. It is also worth noting that although the Emperor Ghost does nothing to threaten the Pac-Mans in the first part of the round touching it is lethal. In the second part, the Emperor Ghost will be follow the player around the maze, as player eat pellets he shoot to Emperor Ghost and he will get redder as player eat pellets. Once 57, 114, 171 and finally 228 pellets are eaten, Clyde, Inky, Pinky and Blinky turns blue respectively, meanwhile, a powerup that resembles a Pac-Man will appear at random position in the maze. Once player eats the powerup, the Emperor Ghost shall jump up and down and explode (that give to player 100.000 points). As the four blue ghosts are thrown off it, sixteen pairs of eyes (which belonged to the Kinky clones) fly away off the top of the screen. After that, you can sit back and enjoy the ending sequence: **TAKE A BOW** |
 
 
 ## Gameplay
