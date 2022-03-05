@@ -1,5 +1,44 @@
 ## Workflow of menus
 ### Main Menu
+Depending on which version of the game you are playing the game is initialized differently. If you are playing from Pac-Man Collection the game starts with a loading screen of the developer and publisher company (Namco) and the other developer company (Mass Media).
+
+![Namco](https://user-images.githubusercontent.com/100405421/156898447-0d911fb2-63a4-47dd-995c-876666f2ef5b.png)
+
+![Mass Media](https://user-images.githubusercontent.com/100405421/156898457-ca3ed260-4ed6-4580-a060-d5cabeb0b048.png)
+
+It is followed by a screen with the copyright of all the games in Pac-Man Collection.
+
+![Copyright](https://user-images.githubusercontent.com/100405421/156898485-4525a812-a96b-4836-85f2-014422e49aed.png)
+
+The next one is a title screen with the name of the game on the top and the copyright in the bottom with a flashing text in the middle of the screen telling you to press start to continue.
+
+![Main Menu (Pac-Man Collection)](https://user-images.githubusercontent.com/100405421/156898504-5e0a425e-1e3f-4e8e-ae56-4692418dbeb3.png)
+
+If you start the game, a screen will appear to switch between Pac-Man (1980), Pac-Mania (1987), Pac-Attack (1993) and Pac-Man Arrangement (1996). It will appear an image with the name of the game you have selected, the buttons to change between games and the button to start the game. The background color alternates between purple, green, blue and orange.
+
+![Pac-Man Arrangement](https://user-images.githubusercontent.com/100405421/156898515-21e8ef87-1498-4f2c-ad8f-47c06095e5d0.png)
+
+When the game starts you will see another title screen with the name of the game (Pac-Man Arrangement) on the top of the image and below it the names of the ghosts and their characteristics. At the bottom of the image it will appear a blinking text telling you to push the a button.
+
+![Ghosts](https://user-images.githubusercontent.com/100405421/156898545-393c8884-3273-4e5b-84d4-41980be7663f.png)
+
+### Game Instructions
+When the game is about to start a little cinematic will appear showing you the new mechanics. In case of the first world it shows you that you can eat the ghosts.
+
+![Instructions](https://user-images.githubusercontent.com/100405421/156898551-aa82fb7d-9648-4ada-b427-b6ab6808b495.png)
+
+### In Game
+Then, when the instructions disappear you will see the game screen.
+
+![Round](https://user-images.githubusercontent.com/100405421/156898600-c93ab952-9b9c-48fb-9949-b9a01f3e55d4.png)
+
+If you die and you are without lives you will see a screen asking you to continue and a countdown from eight to zero.
+
+![Continue](https://user-images.githubusercontent.com/100405421/156898610-42f08726-c94a-4073-9fa6-d6fb3bc9ec55.png)
+
+If you beat the round it will appear a text saying round clear and if in the next round there are new mechanics it will appear the screen with the instructions.
+
+![Round Clear](https://user-images.githubusercontent.com/100405421/156898617-b06826ec-d504-4173-9211-78b049a2d27c.png)
 
 ## HUD Analysis
 
