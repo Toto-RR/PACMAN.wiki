@@ -14,7 +14,7 @@ PAC-MAN ARRANGEMENT
 
 PAC-MAN Arrangement is a 1996 videogame which was initially released as part of the _Namco Classic Collection Volume 2_. Nevertheless, it was later included in _Pac-Man Collection_, alongside several versions of _Namco Museum_.
 
-Like the original _Pac-Man_, _Pac-Man Arrangement_ is a maze game in which the objective is to clear all Pac-Dots on the board by eating them and avoiding hazardous contact with the ghostst that also inhabit the maze.
+Like the original _Pac-Man_, _Pac-Man Arrangement_ is a maze game in which the objective is to clear all Pac-Dots on the board by eating them and avoiding hazardous contact with the ghosts that also inhabit the maze.
 
 ![Pac-Man Screenshot](https://warioforums.com/media/random-pac-man-arrangement-screenshot-0001.228/full)
 
