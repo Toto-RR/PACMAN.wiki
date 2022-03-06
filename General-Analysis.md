@@ -17,6 +17,7 @@ This was the first game in the Pac-Man saga.
 The arcade machine for which the game was launched used the Namco ND-1 board.
 
 Main processor: MC68000 12MHz
+
 Sub-processor: MACH210-15
 Sound processor: C352 Custom IC
 GFX: YAMAHA YGV608-F
