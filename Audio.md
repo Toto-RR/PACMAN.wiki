@@ -20,7 +20,7 @@
 
 
 - [Blue ghost](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/blue-ghost.wav) - Sounds when the blue ghost appears and when the final boss takes the ghosts
-- [Boss hammer](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/boss-hammer.wav) - Sounds at the final boss
+- [Boss hammer](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/boss-hammer.wav) - Sounds when the final boss is taking damage
 - [Coin credit](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/coin%20Credit.wav) - Sounds when inserting a coin
 - [Crash wall](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/crash-wall.wav) - Plays when the boss hits the wall
 - [Extra life](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/extra-life.wav) - Sounds when you kill the final boss
