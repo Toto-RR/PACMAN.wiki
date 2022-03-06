@@ -13,6 +13,8 @@ Final boss
 
 ![Boss2](https://user-images.githubusercontent.com/99950347/156922163-f528b4dc-a689-4a83-98e7-a1dec29c18ef.png)
 
+![Boss3](https://user-images.githubusercontent.com/99950347/156922210-65e539cc-eed1-47da-addc-758b1977a019.png)
+
 ## Level Art
 ![Level1](https://user-images.githubusercontent.com/99950347/156921182-62db72c8-3f80-47cf-bc36-3dc8f3193902.png)
 
