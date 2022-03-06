@@ -2,7 +2,6 @@
 
 | Music| Image of when it starts|
 | ----------- | ----------- |
-| Header | Title |
 | - [Continue](https://github.com/Toto-RR/PACMAN/blob/main/audio/Music/Continue.ogg)| Text |
 | - [Introduction](https://github.com/Toto-RR/PACMAN/blob/main/audio/Music/Introduction.ogg)| Text |
 | - [Last Boss (Phase 1)](https://github.com/Toto-RR/PACMAN/blob/main/audio/Music/Last%20Boss%20(Phase%201).ogg)| Text |
