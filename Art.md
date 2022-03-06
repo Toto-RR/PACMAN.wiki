@@ -22,10 +22,12 @@ The final Boss of Pac-Man Arrangement is a robot that fits the level perfectly, 
 
 ## Level Art
 
-Each two levels presents a different theme compared to the others, which makes the game leave aside the monotonous design
+Each two levels presents a different theme compared to the others, which makes the game leave aside the monotonous design.
 
 ### Level 0
 ![Level1](https://user-images.githubusercontent.com/99950347/156921182-62db72c8-3f80-47cf-bc36-3dc8f3193902.png)
+
+The first level of Pac-Man Arrangement is a colorful setting, which distances it from the usual theme in Pac-Man games.
 
 * [Level 0 Tileset](https://github.com/Toto-RR/PACMAN/tree/6e93836e87dadd5429c05cd256040635d443e358/Sprites/Tileset)
 
