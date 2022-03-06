@@ -1,5 +1,5 @@
 ## Mood analysis
-Pac-Man Arrangement 
+Pac-Man Arrangement presents an updated version of the well-known Namco classic. This game shows a great modernization with respect to previous installments due to its artistic leap. The jump from sprites with a 2D style to ones that are close to three dimensions is what characterizes his artistic renewal.
 
 ## Sprites
 ### Pac-Man
