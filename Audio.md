@@ -3,7 +3,17 @@
 | Music| Image of when it starts|
 | ----------- | ----------- |
 | Header | Title |
-| Paragraph | Text |
+| - []()| Text |
+| - []()| Text |
+| - []()| Text |
+| - []()| Text |
+| - []()| Text |
+| - []()| Text |
+| - []()| Text |
+| - []()| Text |
+| - []()| Text |
+| - []()| Text |
+| - []()| Text |
 
 
 ## FX
@@ -33,7 +43,7 @@
 - [Respawn](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/respawn.wav)
 - [Speed pad](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/speed-pad.wav)
 - [Wakka 2](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/wakka-2.wav)
-- [wakka 3](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/wakka-3.wav)
+- [Wakka 3](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/wakka-3.wav)
 - [Wakka 4](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/wakka-4.wav)
 - [Wakka](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/wakka.wav)
 - [Whirring 2](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/whirring-2.wav)
