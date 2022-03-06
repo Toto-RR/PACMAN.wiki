@@ -32,7 +32,7 @@ Then, when the instructions disappear you will see the game screen.
 
 ![Round](https://user-images.githubusercontent.com/100405421/156898600-c93ab952-9b9c-48fb-9949-b9a01f3e55d4.png)
 
-If you die and you are without lives you will see a screen asking you to continue and a countdown from eight to zero.
+If you die and you are without lives you will see a screen asking you to continue and a countdown from nine to zero.
 
 ![Continue](https://user-images.githubusercontent.com/100405421/156898610-42f08726-c94a-4073-9fa6-d6fb3bc9ec55.png)
 
@@ -50,8 +50,12 @@ Then, the credits of the game will go on and when they are over you will return 
 
 ## HUD Analysis
 
-![Hud Analysis](https://user-images.githubusercontent.com/100405421/156929230-7aa946bc-f3d7-42e2-a7e2-c7397a509a27.png)
+![Hud Analysis](https://user-images.githubusercontent.com/100405421/156930255-2811f633-ac0b-4c5e-b985-84bc68ccc482.png)
 
-* Blue color:
+* Pink color: Life points, quantity of times the players can die before it appears the "Continue?" screen, the first player is the yellow one and the second player is the green one (the number of lifes you got left is measured by Pac-Man's).
+* Green color: Amount of players, it shows the amount of players that are playing at the same time, if the "credit" text is on, it means that you can pay another coin to play as the second player.
+* Blue color: Amount of points you got in the round, the "High score" text show you the best score recorded by a player in the machine.
+* Yellow color: It shows you the part of the game you are playing at.
+* White color: Extra points, it marks the fruits you can take to get extra points.
 
 ## Spritesheet of all the UI elements
