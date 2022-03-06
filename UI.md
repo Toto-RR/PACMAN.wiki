@@ -67,4 +67,5 @@ Sprites:
 Sprites of the logo and all the letters, numbers and symbols in the game.
 
 ![Sprite 1](https://user-images.githubusercontent.com/100405421/156940691-efcb9385-455e-45cd-af15-a9dc77b791ba.png)
+
 Sprites of the worlds and the players lifes.
