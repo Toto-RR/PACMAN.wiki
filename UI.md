@@ -58,6 +58,10 @@ Then, the credits of the game will go on and when they are over you will return 
 * Yellow color: It shows you the part of the game you are playing at.
 * White color: Extra points, it marks the fruits you can take to get extra points.
 
+## Navigation Map
+
+![UI Navigation Map](https://user-images.githubusercontent.com/100405421/156944301-b66dd373-9927-424f-9ebd-7559d298a82b.png)
+
 ## Spritesheet of all the UI elements
 
 Sprites:
