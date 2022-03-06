@@ -35,7 +35,7 @@ _Eduardo Bergillos's_ Github account and responsabilities:
 * Design
 
 _Nixon Correa's_ Github account and responsabilities:
-* [Nixon Correa](https://github.com/Nixonbit3)
+* [Nixonbit3](https://github.com/Nixonbit3)
 * Code
 
 _Mateu Camarasa's_ Github account and responsabilities:
