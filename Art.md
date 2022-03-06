@@ -22,6 +22,8 @@ The final Boss of Pac-Man Arrangement is a robot that fits the level perfectly, 
 
 ### Ghosts
 
+![EC9PhuLVUAAYiZS](https://user-images.githubusercontent.com/99950347/156940008-9094962b-a23a-4e79-9f4f-d5005189bf9a.jpg)
+
 * [Ghost Sprites](https://github.com/Toto-RR/PACMAN/tree/main/Sprites/Ghosts)
 
 ## Level Art
