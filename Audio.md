@@ -3,17 +3,20 @@
 | Music| Image of when it starts|
 | ----------- | ----------- |
 | Header | Title |
+| - [Continue](https://github.com/Toto-RR/PACMAN/blob/main/audio/Music/Continue.ogg)| Text |
+| - [Introduction](https://github.com/Toto-RR/PACMAN/blob/main/audio/Music/Introduction.ogg)| Text |
+| - [Last Boss (Phase 1)](https://github.com/Toto-RR/PACMAN/blob/main/audio/Music/Last%20Boss%20(Phase%201).ogg)| Text |
+| - [Last Boss Roaring (Phase 2)](https://github.com/Toto-RR/PACMAN/blob/main/audio/Music/Last%20Boss%20Roaring%20(Phase%202).ogg)| Text |
+| - [Name Entry (1st Place)](https://github.com/Toto-RR/PACMAN/blob/main/audio/Music/Name%20Entry%20(1st%20Place).ogg)| Text |
+| - [Name Entry (2nd To 5th Place)](https://github.com/Toto-RR/PACMAN/blob/main/audio/Music/Name%20Entry%20(2nd%20To%205th%20Place).ogg)| Text |
+| - [Opening Fanfare](https://github.com/Toto-RR/PACMAN/blob/main/audio/Music/Opening%20Fanfare.ogg)| Text |
+| - [Original Pac-Man Maze (World 1)](https://github.com/Toto-RR/PACMAN/blob/main/audio/Music/Original%20Pac-Man%20Maze%20(World%201).ogg)| Text |
+| - [Round Clear](https://github.com/Toto-RR/PACMAN/blob/main/audio/Music/Round%20Clear.ogg)| Text |
+| - [Round Start](https://github.com/Toto-RR/PACMAN/blob/main/audio/Music/Round%20Start.ogg)| Text |
+| - [Toy Box World (World 0)](https://github.com/Toto-RR/PACMAN/blob/main/audio/Music/Toy%20Box%20World%20(World%200).ogg)| Text |
 | - []()| Text |
-| - []()| Text |
-| - []()| Text |
-| - []()| Text |
-| - []()| Text |
-| - []()| Text |
-| - []()| Text |
-| - []()| Text |
-| - []()| Text |
-| - []()| Text |
-| - []()| Text |
+
+
 
 
 ## FX
