@@ -39,7 +39,7 @@ _Nixon Correa's_ Github account and responsabilities:
 * Code
 
 _Mateu Camarasa's_ Github account and responsabilities:
-* mateu108
+* [mateu108](https://github.com/mateu108)
 * QA
 
 ***
