@@ -1,7 +1,8 @@
 ## Mood analysis
+Pac-Man Arrangement 
 
 ## Sprites
-Pac-man
+Pac-Man
 
 ![Pacman](https://user-images.githubusercontent.com/99950347/156921053-ce41786d-dbab-4dd3-8260-ef48e9914bc4.png)
 
