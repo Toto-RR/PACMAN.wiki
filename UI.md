@@ -14,7 +14,7 @@ The next one is a title screen with the name of the game on the top and the copy
 
 ![Main Menu (Pac-Man Collection)](https://user-images.githubusercontent.com/100405421/156898504-5e0a425e-1e3f-4e8e-ae56-4692418dbeb3.png)
 
-If you start the game, a screen will appear to switch between Pac-Man (1980), Pac-Mania (1987), Pac-Attack (1993) and Pac-Man Arrangement (1996). It will appear an image with the name of the game you have selected, the buttons to change between games and the button to start the game. The background color alternates between purple, green, blue and orange.
+If you start the game, a screen will appear to switch between Pac-Man (1980), Pac-Mania (1987), Pac-Attack (1993) and Pac-Man Arrangement (1996). It will appear an image with the name of the game you have selected, the buttons to change between games and the button to start the game. The background color alternates between purple, green, blue and orange. If you are playing Pac-Man Arrangement from Namco Classic Collection Volume 2, there is no screen of Mass Media, the main menu is with the name of the collection and the screen to select the game is a little bit different too.
 
 ![Pac-Man Arrangement](https://user-images.githubusercontent.com/100405421/156898515-21e8ef87-1498-4f2c-ad8f-47c06095e5d0.png)
 
