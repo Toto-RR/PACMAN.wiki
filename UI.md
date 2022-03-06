@@ -50,4 +50,6 @@ Then, the credits of the game will go on and when they are over you will return 
 
 ## HUD Analysis
 
+![Hud Analysis](https://user-images.githubusercontent.com/100405421/156929230-7aa946bc-f3d7-42e2-a7e2-c7397a509a27.png)
+
 ## Spritesheet of all the UI elements
