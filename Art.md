@@ -10,19 +10,19 @@ Pac-Man Arrangement presents an updated version of the well-known Namco classic.
 
 This new Pac-Man sprite defines the character more clearly (highlighting eyes and mouth) with a different perspective than the original one. This allows it to fit more into the semi-3D context it is in.
 
-[Pac-Man Sprites](https://github.com/Toto-RR/PACMAN/tree/main/Sprites/Pac-Man)
+* [Pac-Man Sprites](https://github.com/Toto-RR/PACMAN/tree/main/Sprites/Pac-Man)
 
 ### Final boss
 
 ![Boss1](https://user-images.githubusercontent.com/99950347/156922070-32742dde-1e8b-4bd1-b326-ee5625c5e543.png)
 
-[Final Boss Sprites](https://github.com/Toto-RR/PACMAN/tree/main/Sprites/FinalBoss)
+* [Final Boss Sprites](https://github.com/Toto-RR/PACMAN/tree/main/Sprites/FinalBoss)
 
 ## Level Art
 ### Level 0
 ![Level1](https://user-images.githubusercontent.com/99950347/156921182-62db72c8-3f80-47cf-bc36-3dc8f3193902.png)
 
-[Level 0 Tileset](https://github.com/Toto-RR/PACMAN/tree/6e93836e87dadd5429c05cd256040635d443e358/Sprites/Tileset)
+* [Level 0 Tileset](https://github.com/Toto-RR/PACMAN/tree/6e93836e87dadd5429c05cd256040635d443e358/Sprites/Tileset)
 
 ### Level4
 ![Level4](https://user-images.githubusercontent.com/99950347/156921188-e2c004d4-4a8d-4329-b92f-55928a93a2d0.png)
