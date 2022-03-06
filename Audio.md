@@ -24,6 +24,7 @@
 - [Crash wall](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/crash-wall.wav) - Plays when the boss hits the wall
 - [Extra life](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/extra-life.wav) - Sounds when you kill the final boss
 - [Fruit eaten](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/fruit-eaten.wav) - Sounds when Pac-Man eats a fruit 
+- [Ghost ambient](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/ghost-ambient.wav) - Sounds when the blue ghost goes fast
 - [Ghost dazed](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/ghost-dazed.wav) - Sounds when the ghost turns
 - [Ghost eaten](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/ghost-eaten.wav) - Sounds when a ghost is eaten
 - [Ghost frightened](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/ghost-frightened.wav) - Sounds when multiple ghosts are killed
