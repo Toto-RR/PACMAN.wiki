@@ -22,6 +22,8 @@ The final Boss of Pac-Man Arrangement is a robot that fits the level perfectly, 
 
 ### Ghosts
 
+Ghosts in Pac-Man Arrangement also change their appearance following the semi 3D theme. They also change their appearance depending on the level you are at.
+
 ![EC9PhuLVUAAYiZS](https://user-images.githubusercontent.com/99950347/156940170-d92ec155-01a9-4655-8c55-e837c2b3e7a6.png)
 
 * [Ghost Sprites](https://github.com/Toto-RR/PACMAN/tree/main/Sprites/Ghosts)
