@@ -9,7 +9,7 @@ Pac-man
 
 Final boss
 
-![Boss1](https://user-images.githubusercontent.com/99950347/156922070-32742dde-1e8b-4bd1-b326-ee5625c5e543.png)
+![Boss1](https://user-images.githubusercontent.com/99950347/156922070-32742dde-1e8b-4bd1-b326-ee5625c5e543.png) ![Boss2](https://user-images.githubusercontent.com/99950347/156922163-f528b4dc-a689-4a83-98e7-a1dec29c18ef.png)
 
 ![Boss2](https://user-images.githubusercontent.com/99950347/156922163-f528b4dc-a689-4a83-98e7-a1dec29c18ef.png)
 
