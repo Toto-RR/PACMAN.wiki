@@ -29,7 +29,36 @@ This game is divided into 6 worlds (World 0 - World 5) and finally the final Bos
 
 ### Characters
 #### Player Characters
-##### Pac-Man
-For starters we have Pac-Man. This character does not need any introduction, but it should be noted that in the case of playing with a partner, player 1 will handle the classic Pac-Man (in yellow) while player 2 will handle Pac-Man but it will be green .
+##### Pac-Man ![NCV2-PM_Pac-Man_(1P)](https://user-images.githubusercontent.com/99719601/156930091-f073c4ee-836c-4143-8b50-a64b81e0f4d3.gif) - ![NCV2-PM_Pac-Man_(2P)](https://user-images.githubusercontent.com/99719601/156930097-a155225d-05d2-4b82-8d2e-8e6b9352203a.gif)
+
+For starters we have Pac-Man. This character does not need any introduction, but it should be noted that in the case of playing with a partner, player 1 will handle the classic Pac-Man (in yellow) while player 2 will handle Pac-Man but it will be green.
+
+#### Non-Player Characters
+
+##### Blinky ![NCV2-PM_Blinky](https://user-images.githubusercontent.com/99719601/156929976-0f9906dc-aba6-4c78-a05e-cb65da803b86.gif) 
+
+Blinky is the red ghost. When Kinky melds with him, he will take on the appearance of an enraged bull and will be able to charge horizontally towards the Pac-Mans if he is in the same aisle as one of them.
+![NCV2-PM_Blinky_(Super)](https://user-images.githubusercontent.com/99719601/156930136-01e26593-f7fa-4d70-b2a4-8e38644ec598.gif)
+
+##### Pinky ![NCV2-PM_Pinky](https://user-images.githubusercontent.com/99719601/156930009-050ee3b7-628c-438f-a96f-d1e1458f5f37.gif) 
+
+Pinky is the pink ghost. When Kinky melds with him, he will take on the appearance of a rabbit and be able to jump directly from his current position to any of the Pac-Man (indicated by glowing circles); however, the only way he can kill a Pac-Man is by doing so is if they can't move from their landing spot in time, or if he catches them.
+![NCV2-PM_Pinky_(Super)](https://user-images.githubusercontent.com/99719601/156930188-cef19d06-6f0b-4c62-8fa3-5109b03dd40e.gif)
+
+
+##### Inky ![NCV2-PM_Inky](https://user-images.githubusercontent.com/99719601/156930033-9440d4e9-f939-4738-add3-57923f399d23.gif)
+
+Inky is the blue ghost.  Inky shall gain a pair of dark glasses after Kinky melds with him, and be able to spawn a transparent copy of himself on the other side of the maze (which will disappear when a power pellet is eaten). 
+![NCV2-PM_Inky_(Super)](https://user-images.githubusercontent.com/99719601/156930220-6e11d559-6e61-4d5f-9ec1-c66e4a8ce5dc.gif)
+
+
+##### Clyde ![NCV2-PM_Clyde](https://user-images.githubusercontent.com/99719601/156930238-3c9c3ceb-7af5-4ba5-99e2-aa3e3bfa1d2e.gif)
+
+Clyde is the orange ghost. He will become obese after Kinky merges with him and will try to slow down the Pac-Mans by spitting out bigger 20-point pellets; this means that if Kinky manages to fuse with him in a round where she goes for him, she can prolong the Pac-Mans' stay in her. ![NCV2-PM_Clyde_(Super)](https://user-images.githubusercontent.com/99719601/156930350-0b776193-12ab-4604-8846-ab4de08238c2.gif)
+
+
+
+
+##### Kinky
 
 ## Controls
