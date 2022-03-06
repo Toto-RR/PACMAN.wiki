@@ -41,6 +41,9 @@ The first level of Pac-Man Arrangement is a colorful setting, which distances it
 ### Level4
 ![Level4](https://user-images.githubusercontent.com/99950347/156921188-e2c004d4-4a8d-4329-b92f-55928a93a2d0.png)
 
+
+Level number 4 returns to dark tones. Blue walls along with the black background are reminiscent of levels from previous editions.
+
 ### Final Level
 ![Boss](https://user-images.githubusercontent.com/99950347/156921189-e602781a-b353-41b7-a607-44b49a3377f7.png)
 
