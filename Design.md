@@ -92,6 +92,6 @@ This new bonus item appears on the fourth level, (initially has "DASH" above it)
 
 
 ## Controls
-**Joystick**: Use the 4-way joystick to direct your Pac-Man around each of the game's twenty-three mazes.
-**Button**: The button on that Namco Classics Collection Vol. 2 control panel has no function here.
-**1 or 2 Player Buttons**: Push these buttons to begin the game as player 1 or player 2.
+* **Joystick**: Use the 4-way joystick to direct your Pac-Man around each of the game's twenty-three mazes.
+* **Button**: The button on that Namco Classics Collection Vol. 2 control panel has no function here.
+* **1 or 2 Player Buttons**: Push these buttons to begin the game as player 1 or player 2.
