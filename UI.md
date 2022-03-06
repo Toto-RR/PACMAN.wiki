@@ -40,6 +40,14 @@ If you beat the round it will appear a text saying round clear and if in the nex
 
 ![Round Clear](https://user-images.githubusercontent.com/100405421/156898617-b06826ec-d504-4173-9211-78b049a2d27c.png)
 
+After completing the entire game and defeating the final boss, then you will get a text thanking you for playing the game, followed by a count of your points earned.
+
+![Results](https://user-images.githubusercontent.com/100405421/156925310-47cb6632-07de-44a1-a2e4-891481dd1705.png)
+
+Then, the credits of the game will go on and when they are over you will return to the main menu.
+
+![Credits](https://user-images.githubusercontent.com/100405421/156928258-b484a0f5-a795-4a83-86e5-5d40848fd5b3.png)
+
 ## HUD Analysis
 
 ## Spritesheet of all the UI elements
