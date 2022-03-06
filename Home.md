@@ -30,8 +30,8 @@ _Dani Mariages's_ Github account and responsabilities:
 * [DaniMariages](https://github.com/DaniMariages)
 * Art
 
-_Edu Bergillos's_ Github account and responsabilities:
-* 
+_Eduardo Bergillos's_ Github account and responsabilities:
+* [eduardobr33](https://github.com/eduardobr33)
 * Design
 
 _Nixon Correa's_ Github account and responsabilities:
