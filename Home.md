@@ -30,15 +30,15 @@ _Dani Mariages's_ Github account and responsabilities:
 * [DaniMariages](https://github.com/DaniMariages)
 * Art
 
-__ Github account and responsabilities:
+_Edu Bergillos's_ Github account and responsabilities:
 * 
 * Design
 
-__ Github account and responsabilities:
+_Nixon Correa's_ Github account and responsabilities:
 * 
 * Code
 
-__ Github account and responsabilities:
+_Mateu Camarasa's_ Github account and responsabilities:
 * 
 * QA
 
