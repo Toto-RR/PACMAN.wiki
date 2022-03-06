@@ -28,3 +28,12 @@ Board composition: Single Board-Surface mounted roms
 ![image](https://user-images.githubusercontent.com/99950302/156938999-29dd9245-677a-4485-a197-0de8126c521c.png)
 
 ## History of the game
+Pac-Man arrangement was released in 1996 by Namco as part of the Namco Classic Collection Vol. 2. It is a collection of seven popular Namco arcade games. Namco was founded in 1955 by Masaya Nakamura, the current president, in Tokyo. It started as a coin-operated game operator. Later, in 1959, he partnered with Walt Disney, who provided the company with resources to expand. The company entered the video game industry in 1974 after acquiring the Japanese division of Atari, distributing games as a breakout for Japan. The first Pac-Man saga game was released in 1980, and was one of the company's first major hits.
+
+![image](https://user-images.githubusercontent.com/99950302/156939456-7263d97e-e870-482c-bb8d-a7c1021dc334.png)
+
+Pac-Man was created by video game designer Toru Iwatani. Iwatani was inspired by a pizza that was missing a piece to create the famous protagonist of the saga. Its name comes from the onomatopoeia paku (パ ク) which represents the sound produced when the mouth is opened and closed. It was originally marketed in Japan under the name Puck-Man, but the American distributor Midway changed it to Pac-Man for the USA market, as puck looks like fuck.
+
+![image](https://user-images.githubusercontent.com/99950302/156939475-d362b644-3dac-4c6f-a31f-0f9b0568a3af.png)
+
+For this game many more games have been created for this saga to more than 50 games that make it up today.
