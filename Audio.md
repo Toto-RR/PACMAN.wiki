@@ -38,7 +38,7 @@
 - [Item appear](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/item-appear.wav) - Sounds when an item appears
 - [Jump pad](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/jump-pad.wav) - Sounds when someone jumps
 - [Life lost](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/life-lost.wav) - Sounds when you lose a life
-- [Long wakka](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/long%20wakka.wav) - Long sound of Pac-Man eating
+- [Long wakka](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/long-wakka.wav) - Long sound of Pac-Man eating
 - [Opening fanfare](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/opening-fanfare.wav) - Sounds when you start the game
 - [Power up](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/power-up.wav) - Sounds when you eat an item that upgrades pacman
 - [Respawn](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/respawn.wav) - Sounds when Pac-Man reappears
