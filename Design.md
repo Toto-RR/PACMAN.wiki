@@ -48,7 +48,7 @@ Pinky is the pink ghost. When Kinky melds with him, he will take on the appearan
 
 ##### Inky ![NCV2-PM_Inky](https://user-images.githubusercontent.com/99719601/156930033-9440d4e9-f939-4738-add3-57923f399d23.gif)
 
-Inky is the blue ghost.  Inky shall gain a pair of dark glasses after Kinky melds with him, and be able to spawn a transparent copy of himself on the other side of the maze (which will disappear when a power pellet is eaten). 
+Inky is the light blue ghost.  Inky shall gain a pair of dark glasses after Kinky melds with him, and be able to spawn a transparent copy of himself on the other side of the maze (which will disappear when a power pellet is eaten). 
 ![NCV2-PM_Inky_(Super)](https://user-images.githubusercontent.com/99719601/156930220-6e11d559-6e61-4d5f-9ec1-c66e4a8ce5dc.gif)
 
 
@@ -56,9 +56,23 @@ Inky is the blue ghost.  Inky shall gain a pair of dark glasses after Kinky meld
 
 Clyde is the orange ghost. He will become obese after Kinky merges with him and will try to slow down the Pac-Mans by spitting out bigger 20-point pellets; this means that if Kinky manages to fuse with him in a round where she goes for him, she can prolong the Pac-Mans' stay in her. ![NCV2-PM_Clyde_(Super)](https://user-images.githubusercontent.com/99719601/156930350-0b776193-12ab-4604-8846-ab4de08238c2.gif)
 
+##### Kinky ![NCV2-PM_Kinky](https://user-images.githubusercontent.com/99719601/156930600-9d0d5eb1-63ea-446c-b010-cc518025553f.gif)
 
+Kinky is the new blue ghost. If any of the Pac-Man eats it, it will act as an energy pill and make the four remaining ghosts vulnerable (and they're worth  200, 400, 800, 1600, and 3200 when eaten, but if Pac-Man eats an energy pill first and then eat Kinky before it disappears, its point value won't reset, so each ghost eaten after the fifth is worth 7650 points). Also, when a "super" ghost is eaten, it is worth twice its usual point value, and Kinky initially only gets two chances to fuse with one ghost, but starting on the seventh round, he will have three chances to fuse with two ( and since the eleventh round, four opportunities to merge with three). Starting with the fifteenth round, he will have five chances to merge with the four ghosts, and starting with the nineteenth round, he will have six chances to do the same.
 
+### Room Objects
+#### Walls
+The walls of the levels vary according to the setting of the level, but all fulfill the function of not letting the player or the ghosts pass.
 
-##### Kinky
+#### Dash Arrows ![NCV2-PM_Dash_Arrow](https://user-images.githubusercontent.com/99719601/156931237-53bedd79-98df-4bc7-b4ff-869e7a96e891.gif)
+This new bonus item appears on the fourth level, (initially has "DASH" above it). If Pac-Man eats one by moving on it in the direction it's pointing, it will charge from one side of the maze to the other (and temporarily spin any inedible ghosts it passes by). However, if the four returning ghosts are edible, they will be eaten when a Pac-Man eats a Dash Arrow by moving over it in the direction he is pointing and passing them.
+
+### Scoring Objects
+#### Regular bonus items
+| Round | 1 | 4 | 23 |
+| :--- | :--- | :--- | :--- |
+| Item  | ![NCV2-PM_Pineapple](https://user-images.githubusercontent.com/99719601/156932047-c53467ca-c62f-4822-96b8-ea76260ae2af.gif) | ![NCV2-PM_Peach](https://user-images.githubusercontent.com/99719601/156932079-841bfcb4-f81d-4687-ac2c-c2d49a650390.gif) | Level 23 has no bonus item |
+| Points | 100 | 500 | ------------------------------ |
+
 
 ## Controls
