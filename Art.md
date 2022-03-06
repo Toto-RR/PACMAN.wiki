@@ -8,6 +8,8 @@ Pac-Man Arrangement presents an updated version of the well-known Namco classic.
 
 ![Pacman](https://user-images.githubusercontent.com/99950347/156921053-ce41786d-dbab-4dd3-8260-ef48e9914bc4.png)
 
+This new Pac-Man sprite defines the character more clearly (highlighting eyes and mouth) with a different perspective than the original one. This allows it to fit more into the semi-3D context it is in.
+
 [Pac-Man Sprites](https://github.com/Toto-RR/PACMAN/tree/main/Sprites/Pac-Man)
 
 ### Final boss
