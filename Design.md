@@ -23,7 +23,7 @@ The objective of all levels is take all pellets without let ghosts touch the pla
 
 ## Gameplay
 Pac-man Arrangement is a game that can be played alone or with a partner, where the objective is to make Pac-Man eat all the "Pac-Dots" that are scattered around the level without any ghost touching him. Once the player has eaten all the Pac-Dots, he can advance to the next level.
-The levels are labyrinths in which both the player and the ghosts can move freely. Within this maze, Pac-Dots and Super Pac-Dots are distributed, which give a bonus that allows Pac-Man to eat the ghosts.
+The levels are labyrinths in which both the player and the ghosts can move freely. Within this maze, Pac-Dots and Super Pac-Dots are distributed, which give a bonus that allows Pac-Man to eat the ghosts. If ghosts are eated, they will go to the regenerator, from where they could re-enter the labyrinth. 
 If the ghosts touch Pac-Man, he will lose a life, when he loses all lives, the game is over (the player has a total of 3 lives per game).
 This game is divided into 6 worlds (World 0 - World 5) and finally the final Boss room.
 
@@ -73,6 +73,28 @@ This new bonus item appears on the fourth level, (initially has "DASH" above it)
 | :--- | :--- | :--- | :--- |
 | Item  | ![NCV2-PM_Pineapple](https://user-images.githubusercontent.com/99719601/156932047-c53467ca-c62f-4822-96b8-ea76260ae2af.gif) | ![NCV2-PM_Peach](https://user-images.githubusercontent.com/99719601/156932079-841bfcb4-f81d-4687-ac2c-c2d49a650390.gif) | Level 23 has no bonus item |
 | Points | 100 | 500 | ------------------------------ |
+
+#### Special bonus items
+* ![NCV2-PM_Red_Capsule](https://user-images.githubusercontent.com/99719601/156932742-24fdfcba-7194-4188-8766-a08723b9bfa4.gif) Red Capsule: Increase Pac-Man speed.
+
+* ![NCV2-PM_Pink_Capsule](https://user-images.githubusercontent.com/99719601/156932767-32efcd1f-c0fa-475e-a7ce-5f3b3a2b3d3b.gif)    ![NCV2-PM_Brown_Sack](https://user-images.githubusercontent.com/99719601/156932771-2feb39ac-54dd-4e52-9979-5130c64fa3dd.gif) Pink Capsule and Brown Stack: These two will cause all five ghosts to fly into a huge sack in their regenerator for a few seconds.
+
+* ![NCV2-PM_Blue_Capsule](https://user-images.githubusercontent.com/99719601/156932867-e239619c-6f33-4d33-b9d1-ea5e638d132c.gif) Blue Capsule: This one shall spawn a transparent copy of the Pac-Man who eats it upon the other side of the maze, for a short period of time.
+
+* ![NCV2-PM_Orange_Capsule](https://user-images.githubusercontent.com/99719601/156932938-9c38aaa1-84d3-4759-8d22-11529d7da5d3.gif) Orange Capsule: This will increase the digestion speed of the Pac-Man pellets, as some are larger.
+
+* ![NCV2-PM_Gold_Capsule](https://user-images.githubusercontent.com/99719601/156933012-9f78ce1f-049d-4338-bccf-023efbf24d31.gif) Gold Capsule: This will give Pac-Man an extra 100 points (and make him laugh like Inky does when he spawns his copy).
+
+* ![NCV2-PM_Magic_Wand](https://user-images.githubusercontent.com/99719601/156933063-a0c63153-4129-443b-a9fa-0b3840d8b7a8.gif) Magic Wand: This will transform all five ghosts into gift boxes which are worth 1000 points when eaten, for a short period of time.
+
+* ![NCV2-PM_Extra_Life](https://user-images.githubusercontent.com/99719601/156933110-09440a55-989f-40e9-b2b6-acc36052e687.gif) Extra life: This one resembles the original Pac-Man and will give an extra life.
+
+
+
+
+
+
+
 
 
 ## Controls
