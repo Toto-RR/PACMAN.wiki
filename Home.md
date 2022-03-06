@@ -26,7 +26,7 @@ _Antonio Romanos's_ Github account and responsabilities:
 * [Toto-RR](https://github.com/Toto-RR)
 * Management
 
-__ Github account and responsabilities:
+_Dani Mariages's_ Github account and responsabilities:
 * [DaniMariages](https://github.com/DaniMariages)
 * Art
 
