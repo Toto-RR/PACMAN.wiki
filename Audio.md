@@ -3,8 +3,7 @@
 | Music| Image of when it starts|
 | ----------- | ----------- |
 | - [Continue](https://github.com/Toto-RR/PACMAN/blob/main/audio/Music/Continue.ogg)|
-![Continue](https://user-images.githubusercontent.com/99950497/156938499-6b6da661-402d-4ed3-aa4b-965ce5a8a409.png)
-|
+![Continue](https://user-images.githubusercontent.com/99950497/156938499-6b6da661-402d-4ed3-aa4b-965ce5a8a409.png)|
 | - [Introduction](https://github.com/Toto-RR/PACMAN/blob/main/audio/Music/Introduction.ogg)| Text |
 | - [Last Boss (Phase 1)](https://github.com/Toto-RR/PACMAN/blob/main/audio/Music/Last%20Boss%20(Phase%201).ogg)| Text |
 | - [Last Boss Roaring (Phase 2)](https://github.com/Toto-RR/PACMAN/blob/main/audio/Music/Last%20Boss%20Roaring%20(Phase%202).ogg)| Text |
