@@ -15,9 +15,12 @@ Pac-Man Arrangement
 ![Boss3](https://user-images.githubusercontent.com/99950347/156922210-65e539cc-eed1-47da-addc-758b1977a019.png) ![Boss4](https://user-images.githubusercontent.com/99950347/156922238-d9d2e3d2-c256-4ef3-b24e-8cfed9f60536.png)
 
 ## Level Art
+### Level 0
 ![Level1](https://user-images.githubusercontent.com/99950347/156921182-62db72c8-3f80-47cf-bc36-3dc8f3193902.png)
 
+### Level4
 ![Level4](https://user-images.githubusercontent.com/99950347/156921188-e2c004d4-4a8d-4329-b92f-55928a93a2d0.png)
 
+### Final Level
 ![Boss](https://user-images.githubusercontent.com/99950347/156921189-e602781a-b353-41b7-a607-44b49a3377f7.png)
 
