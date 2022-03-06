@@ -6,8 +6,6 @@ Pac-Man
 
 ![Pacman](https://user-images.githubusercontent.com/99950347/156921053-ce41786d-dbab-4dd3-8260-ef48e9914bc4.png)
 
-![Sin título-1](https://user-images.githubusercontent.com/99950347/156922020-c5482a5c-7843-4224-9114-861cc69fec18.png)
-
 [Pac-Man Sprites](https://github.com/Toto-RR/PACMAN/tree/main/Sprites/Pac-Man)
 
 Final boss
