@@ -20,6 +20,10 @@ The final Boss of Pac-Man Arrangement is a robot that fits the level perfectly, 
 
 * [Final Boss Sprites](https://github.com/Toto-RR/PACMAN/tree/main/Sprites/FinalBoss)
 
+### Ghosts
+
+* [Ghost Sprites](https://github.com/Toto-RR/PACMAN/tree/main/Sprites/Ghosts)
+
 ## Level Art
 
 Each two levels presents a different theme compared to the others, which makes the game leave aside the monotonous design.
