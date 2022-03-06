@@ -19,35 +19,41 @@
 ## FX
 
 
-- [Blue ghost](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/blue-ghost.wav)
-- [Boss hammer](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/boss-hammer.wav)
-- [Coin credit](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/coin%20Credit.wav)
-- [Crash wall](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/crash-wall.wav)
-- [Extra life](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/extra-life.wav)
-- [Fruit eaten](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/fruit-eaten.wav)
-- [Ghost dazed](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/ghost-dazed.wav)
-- [Ghost eaten](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/ghost-eaten.wav)
-- [Ghost frightened](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/ghost-frightened.wav)
-- [Ghost laugh 2](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/ghost-laugh-2.wav)
-- [Ghost laugh](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/ghost-laugh.wav)
-- [Ghost lg eaten](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/ghost-lg-eaten.wav)
-- [Ghost regen](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/ghost-regen.wav)
-- [Ghost scared 2](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/ghost-scared-2.wav)
-- [Ghost scared](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/ghost-scared.wav)
-- [Ghost touched](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/ghost-touched.wav)
-- [Item appear](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/item-appear.wav)
-- [Jump pad](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/jump-pad.wav)
-- [Life lost](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/life-lost.wav)
-- [Long wakka](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/long%20wakka.wav)
-- [Opening fanfare](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/opening-fanfare.wav)
-- [Power up](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/power-up.wav)
-- [Respawn](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/respawn.wav)
-- [Round clear](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/round-clear.wav)
-- [Round start](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/round-start.wav)
-- [Speed pad](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/speed-pad.wav)
-- [Wakka 2](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/wakka-2.wav)
-- [Wakka 3](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/wakka-3.wav)
-- [Wakka 4](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/wakka-4.wav)
-- [Wakka](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/wakka.wav)
-- [Whirring 2](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/whirring-2.wav)
-- [Whirring](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/whirring.wav)
+- [Blue ghost](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/blue-ghost.wav) - Sounds when the blue ghost appears and when the final boss takes the ghosts
+- [Boss hammer](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/boss-hammer.wav) - Sounds at the final boss
+- [Coin credit](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/coin%20Credit.wav) - sounds when inserting a coin
+- [Crash wall](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/crash-wall.wav) - Plays when the boss hits the wall
+- [Extra life](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/extra-life.wav) - Sounds when you kill the final boss
+- [Fruit eaten](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/fruit-eaten.wav) - Sounds when you eat a fruit 
+- [Ghost dazed](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/ghost-dazed.wav) - Sounds when the ghost turns
+- [Ghost eaten](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/ghost-eaten.wav) - Sounds when a ghost is eaten
+- [Ghost frightened](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/ghost-frightened.wav) - Sounds when multiple ghosts are killed
+- [Ghost laugh 2](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/ghost-laugh-2.wav) - Sounds when the final boss is going to make an attack
+- [Ghost laugh](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/ghost-laugh.wav) - Sounds when one ghost absorbs another
+- [Ghost lg eaten](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/ghost-lg-eaten.wav) - Plays when a boss ghost is eaten
+- [Ghost regen](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/ghost-regen.wav) - Sounds when a ghost reappears
+- [Ghost scared 2](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/ghost-scared-2.wav) - Sounds when you can eat ghosts and there is a strong one
+- [Ghost scared](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/ghost-scared.wav) - Sounds when you can eat ghosts
+- [Ghost touched](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/ghost-touched.wav) - Sounds when you touch a ghost
+- [Item appear](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/item-appear.wav) - Sounds when an item appears
+- [Jump pad](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/jump-pad.wav) - Sounds when someone jumps
+- [Life lost](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/life-lost.wav) - Sounds when you lose a life
+- [Long wakka](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/long%20wakka.wav) - Long sound of pacman eating
+- [Opening fanfare](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/opening-fanfare.wav) - Sounds when you start the game
+- [Power up](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/power-up.wav) - Sounds when you eat an item that upgrades pacman
+- [Respawn](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/respawn.wav) - Sounds when pacman reappears
+- [Round clear](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/round-clear.wav) - Sounds when you win the level
+- [Round start](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/round-start.wav) - Sounds when the new level starts
+- [Speed pad](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/speed-pad.wav) - Sounds when pacman is shot
+- [Wakka 2](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/wakka-2.wav) - Sounds when pacman eats
+- [Wakka 3](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/wakka-3.wav) - Sounds when pacman eats
+- [Wakka 4](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/wakka-4.wav) - Sounds when pacman eats
+- [Wakka](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/wakka.wav) - Sounds when pacman eats
+- [Whirring 2](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/whirring-2.wav) - Sounds when the ghosts turn on the robot
+- [Whirring](https://github.com/Toto-RR/PACMAN/blob/main/audio/FX/whirring.wav) - Sounds when the robot moves with the ghosts
+
+
+
+
+
+## [All Audio Files](https://github.com/Toto-RR/PACMAN/tree/main/audio)
