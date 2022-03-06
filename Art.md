@@ -16,6 +16,8 @@ This new Pac-Man sprite defines the character more clearly (highlighting eyes an
 
 ![Boss1](https://user-images.githubusercontent.com/99950347/156922070-32742dde-1e8b-4bd1-b326-ee5625c5e543.png)
 
+The final Boss of Pac-Man Arrangement is a robot that fits the level perfectly, this new boss presents a new playstyle in the game.
+
 * [Final Boss Sprites](https://github.com/Toto-RR/PACMAN/tree/main/Sprites/FinalBoss)
 
 ## Level Art
