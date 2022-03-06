@@ -6,6 +6,12 @@ Pac-Man Arrangement is an arcade game that follows the Pac-man format, it treats
 The origin of the genre was Pac-man, an arcade game developed by Namco and released on May 22, 1980.
  
 ## Similar games
+Pac-Man is an arcade game produced by Namco in 1980. The player controls the character who is a round yellow character with a triangle-shaped piece missing, simulating the character's mouth. The player must go through the map, which it’s a maze, and collect all the points (pac-dots) to complete the level. Apart from the pac-dots, fruits appear on the map that allow you to increase the final score, but they aren’t necessary to complete the level. In this maze there are four ghosts that chase the character and each one has different stats. The player can collect some power-ups located throughout the maze and for a limited time he can eat the ghosts that reappear in the middle of the map after a while.
+
+This was the first game in the Pac-Man saga.
+
+![image](https://user-images.githubusercontent.com/99950302/156938915-ba9f5e1f-5697-4f58-8472-60f0b7a91efe.png)
+
 
 ## Technical profile
 
