@@ -22,5 +22,14 @@ The objective of all levels is take all pellets without let ghosts touch the pla
 
 
 ## Gameplay
+Pac-man Arrangement is a game that can be played alone or with a partner, where the objective is to make Pac-Man eat all the "Pac-Dots" that are scattered around the level without any ghost touching him. Once the player has eaten all the Pac-Dots, he can advance to the next level.
+The levels are labyrinths in which both the player and the ghosts can move freely. Within this maze, Pac-Dots and Super Pac-Dots are distributed, which give a bonus that allows Pac-Man to eat the ghosts.
+If the ghosts touch Pac-Man, he will lose a life, when he loses all lives, the game is over (the player has a total of 3 lives per game).
+This game is divided into 6 worlds (World 0 - World 5) and finally the final Boss room.
+
+### Characters
+#### Player Characters
+##### Pac-Man
+For starters we have Pac-Man. This character does not need any introduction, but it should be noted that in the case of playing with a partner, player 1 will handle the classic Pac-Man (in yellow) while player 2 will handle Pac-Man but it will be green .
 
 ## Controls
