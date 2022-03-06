@@ -48,6 +48,10 @@ Then, the credits of the game will go on and when they are over you will return 
 
 ![Credits](https://user-images.githubusercontent.com/100405421/156928258-b484a0f5-a795-4a83-86e5-5d40848fd5b3.png)
 
+### Navigation Map
+
+![UI Navigation Map](https://user-images.githubusercontent.com/100405421/156944301-b66dd373-9927-424f-9ebd-7559d298a82b.png)
+
 ## HUD Analysis
 
 ![Hud Analysis](https://user-images.githubusercontent.com/100405421/156930255-2811f633-ac0b-4c5e-b985-84bc68ccc482.png)
@@ -57,10 +61,6 @@ Then, the credits of the game will go on and when they are over you will return 
 * Blue color: Amount of points you got in the round, the "High score" text show you the best score recorded by a player in the machine.
 * Yellow color: It shows you the part of the game you are playing at.
 * White color: Extra points, it marks the fruits you can take to get extra points.
-
-## Navigation Map
-
-![UI Navigation Map](https://user-images.githubusercontent.com/100405421/156944301-b66dd373-9927-424f-9ebd-7559d298a82b.png)
 
 ## Spritesheet of all the UI elements
 
