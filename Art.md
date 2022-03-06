@@ -11,6 +11,7 @@ Pac-Man Arrangement
 ### Final boss
 
 ![Boss1](https://user-images.githubusercontent.com/99950347/156922070-32742dde-1e8b-4bd1-b326-ee5625c5e543.png)
+
 [Final Boss Sprites](https://github.com/Toto-RR/PACMAN/tree/main/Sprites/FinalBoss)
 
 ## Level Art
