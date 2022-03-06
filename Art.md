@@ -10,9 +10,8 @@ Pac-Man Arrangement
 
 ### Final boss
 
-![Boss1](https://user-images.githubusercontent.com/99950347/156922070-32742dde-1e8b-4bd1-b326-ee5625c5e543.png) ![Boss2](https://user-images.githubusercontent.com/99950347/156922163-f528b4dc-a689-4a83-98e7-a1dec29c18ef.png)
-
-![Boss3](https://user-images.githubusercontent.com/99950347/156922210-65e539cc-eed1-47da-addc-758b1977a019.png) ![Boss4](https://user-images.githubusercontent.com/99950347/156922238-d9d2e3d2-c256-4ef3-b24e-8cfed9f60536.png)
+![Boss1](https://user-images.githubusercontent.com/99950347/156922070-32742dde-1e8b-4bd1-b326-ee5625c5e543.png)
+[Final Boss Sprites](https://github.com/Toto-RR/PACMAN/tree/main/Sprites/FinalBoss)
 
 ## Level Art
 ### Level 0
