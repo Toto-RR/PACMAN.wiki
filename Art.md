@@ -8,6 +8,8 @@ Pac-Man
 
 ![Sin título-1](https://user-images.githubusercontent.com/99950347/156922020-c5482a5c-7843-4224-9114-861cc69fec18.png)
 
+# Pac-Man Sprites
+
 Final boss
 
 ![Boss1](https://user-images.githubusercontent.com/99950347/156922070-32742dde-1e8b-4bd1-b326-ee5625c5e543.png) ![Boss2](https://user-images.githubusercontent.com/99950347/156922163-f528b4dc-a689-4a83-98e7-a1dec29c18ef.png)
