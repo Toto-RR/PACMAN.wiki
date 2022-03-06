@@ -36,7 +36,7 @@ If you die and you are without lives you will see a screen asking you to continu
 
 ![Continue](https://user-images.githubusercontent.com/100405421/156898610-42f08726-c94a-4073-9fa6-d6fb3bc9ec55.png)
 
-If you beat the round it will appear a text saying round clear and if in the next round there are new mechanics it will appear the screen with the instructions.
+If you beat the round it will appear a text saying round clear and another screen with a summary of the points obtained by the two players, if in the next round there are new mechanics it will appear the cinematic with the instructions.
 
 ![Round Clear](https://user-images.githubusercontent.com/100405421/156898617-b06826ec-d504-4173-9211-78b049a2d27c.png)
 
