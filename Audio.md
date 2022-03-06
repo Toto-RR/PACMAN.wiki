@@ -3,7 +3,7 @@
 | Music| Image of when it starts|
 | ----------- | ----------- |
 | - [Continue](https://github.com/Toto-RR/PACMAN/blob/main/audio/Music/Continue.ogg)|![Continue](https://user-images.githubusercontent.com/99950497/156938499-6b6da661-402d-4ed3-aa4b-965ce5a8a409.png)|
-| - [Introduction](https://github.com/Toto-RR/PACMAN/blob/main/audio/Music/Introduction.ogg)|![Introduction](https://user-images.githubusercontent.com/99950497/156938722-e72fc5c6-1d3b-4f13-95f0-49296c5bdd43.png)|
+| - [Instructions](https://github.com/Toto-RR/PACMAN/blob/main/audio/Music/Introduction.ogg)|![Instructions](https://user-images.githubusercontent.com/99950497/156938722-e72fc5c6-1d3b-4f13-95f0-49296c5bdd43.png)|
 | - [Last Boss (Phase 1)](https://github.com/Toto-RR/PACMAN/blob/main/audio/Music/Last%20Boss%20(Phase%201).ogg)|![last boss phase 1](https://user-images.githubusercontent.com/99950497/156938747-8c4c09de-0037-4f40-afaf-10a778b2d654.png)|
 | - [Last Boss Roaring (Phase 2)](https://github.com/Toto-RR/PACMAN/blob/main/audio/Music/Last%20Boss%20Roaring%20(Phase%202).ogg)|![last boss phase 2](https://user-images.githubusercontent.com/99950497/156938759-ad00ff47-b49c-4aee-8724-7d181bff3a41.png)|
 | - [Name Entry (1st Place)](https://github.com/Toto-RR/PACMAN/blob/main/audio/Music/Name%20Entry%20(1st%20Place).ogg)|![name entry](https://user-images.githubusercontent.com/99950497/156938770-590f9385-c745-4d51-aa31-94f6ac32a8e7.png)|
