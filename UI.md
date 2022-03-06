@@ -61,6 +61,11 @@ Then, the credits of the game will go on and when they are over you will return 
 ## Spritesheet of all the UI elements
 
 Sprites:
-![Sprite 1](https://user-images.githubusercontent.com/100405421/156940691-efcb9385-455e-45cd-af15-a9dc77b791ba.png)
+
 ![Sprite 2](https://user-images.githubusercontent.com/100405421/156940638-aefd9323-1ff3-4782-a6b5-2033205aa8e4.png)
 
+Sprites of the logo and all the letters, numbers and symbols in the game.
+
+![Sprite 1](https://user-images.githubusercontent.com/100405421/156940691-efcb9385-455e-45cd-af15-a9dc77b791ba.png)
+
+Sprites of the worlds and the players lifes.
